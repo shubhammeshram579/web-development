@@ -25,6 +25,8 @@ const empRegister = asyncHandler(async (req, res) => {
   try {
     const { employeeName, email, password, occupation } = req.body;
 
+    console.log(req.body)
+
     if (!employeeName || !email || !password || !occupation) {
       throw new ApiError(404, "all field is required");
     }
@@ -153,5 +155,25 @@ const emplogout = asyncHandler(async (req, res) => {
 });
 
 
+const Currentemp = asyncHandler( async (req,res) => {
+  try {
+    const emp = await Employees.find({}).select("-password -refreshToken")
 
-export { empRegister, empLogin,emplogout };
+    if(!emp){
+        throw new ApiError(404, "employee not founds");
+    }
+    
+
+    return res.status(200).json(
+      new ApiResponse(201,emp, "succes")
+    )
+  } catch (error) {
+        throw new ApiError(401, error?.message || "employee not found");
+    
+  }
+
+})
+
+
+
+export { empRegister, empLogin,emplogout ,Currentemp};

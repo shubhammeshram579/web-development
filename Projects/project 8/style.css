@@ -1,0 +1,117 @@
+
+*{
+   margin: 0px;
+   padding: 0px;
+}
+
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+/* .head{
+    background-color: gray;
+
+}
+
+#title{
+    color: rebeccapurple;
+} */
+
+
+.head{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #1c1b1b;
+}
+
+
+#logo{
+    color: yellow;
+    font-size: 20px;
+}
+
+.navitem{
+      display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 20px;
+  
+}
+
+.linitem{
+    color: yellow;
+    text-decoration:none;
+    text-transform: uppercase;
+    font-size: medium;
+
+}
+
+.linitem:hover{
+    color: green;
+    text-decoration: underline;
+    transform: scale(1.1);
+    opacity: 50%;
+}
+
+
+.page1{
+    height: 50vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.heroimage{
+     height: 91vh;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    z-index: 10;
+
+}
+
+
+.herotitel{
+    color: #fff;
+    position: relative;
+    z-index: 20;
+    font-size: 100px;
+    text-align: center;
+    padding-top:300px;
+    text-transform: uppercase;
+    text-shadow: 1px 5px red;
+}
+
+.herotitel:hover{
+    transform: scale(0.9);
+   transition:  0.5s linear;
+    opacity: 50;
+
+
+}
+
+.herbtn{
+    background-color: #111;
+    color: #fff;
+    padding: 4px 10px;
+    position: relative;
+    z-index: 20;
+    text-align: center;
+    border-radius: 20px;  
+    
+}
+
+
