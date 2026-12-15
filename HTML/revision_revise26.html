@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       * {
+        padding: 0px;
+        margin: 0px;
+       }
+
+       section{
+        background-color: grey;
+        display: flex ;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 100px;
+       }
+
+       header{
+        background-color: #111;
+        display: flex ;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+
+       }
+
+       header h1{
+        color: yellow;
+       }
+
+       header h2{
+        color: blue;
+       }
+
+       nav{
+        display: flex ;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 10px 30px;
+        background-color: aquamarine;
+
+       }
+
+       #logo a{
+        color: black;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: 600;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       }
+
+       .navitem a{
+        color: black;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: 600;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+       }
+
+       .heroimg{
+        border-radius: 10px;
+       }
+
+       .dec{
+        text-transform: capitalize;
+        font-weight: 700;
+        color: aquamarine;
+       }
+
+       p{
+        text-align: justify;
+        color: #fff;
+        padding: 20px;
+       }
+
+       .unorderlist  ul{
+        color: rebeccapurple;
+       }
+       .orderlist  ol{
+        color: green;
+       }
+
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>personal information</h1>
+        <h2>shubham</h2>
+    </header>
+    <nav>
+        <div id="logo">
+            <a href="#">logo</a>
+        </div>
+        <div class="navitem">
+        <a href="#">home</a>
+        <a href="#">project</a>
+        <a href="#">about</a>
+        </div>
+    </nav>
+    <section>
+        <img class="heroimg" src="https://images.pexels.com/photos/30671126/pexels-photo-30671126.jpeg" alt="" height="500px"
+            width="100%" style="object-fit: cover;">
+    </section>
+
+    <section>
+        <h3 class="dec">description</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt perspiciatis ab numquam inventore pariatur
+            iure quaerat, eaque excepturi at ducimus minus doloribus distinctio fugit repellat quos corporis ea dolore
+            ipsum, praesentium dolor aspernatur neque, sequi nam? Animi omnis reiciendis perferendis nesciunt aspernatur
+            dolorum assumenda nemo, iure inventore magni consectetur facere consequatur odio vel, ut, atque sit
+            provident. Quos repudiandae eos dolore, maiores atque, quia aspernatur vel consequuntur labore dolorem ipsa
+            possimus, beatae sequi deserunt! Qui at quis id aperiam laborum provident magnam eos similique cum veritatis
+            nam deserunt deleniti, nisi illum expedita totam porro sint nemo quisquam fugit soluta sequi?
+        </p>
+    </section>
+
+    <section>
+        <div class="document">
+            <a href="https://www.google.com/?zx=1797250342170" target="_blank">google</a>
+            <a href="https://www.google.com/?zx=1797250342170" target="_blank">youtube</a>
+            <a href="https://www.google.com/?zx=1797250342170" target="_blank">linkdin</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="unorderlist">
+        <ul>
+            <tr>
+                <li>css</li>
+                <li>html</li>
+                <li>javascript</li>
+                <li>react</li>
+            </tr>
+        </ul>
+        </div>
+
+        <div class="orderlist">
+            <ol>
+                <tr>
+                    <li>html</li>
+                    <li>css</li>
+                    <li>javascript</li>
+                </tr>
+            </ol>
+        </div>
+
+    </section>
+
+    <section>
+        <h2>Ai video</h2>
+        <video src="https://www.pexels.com/download/video/36380551/" controls height="500px" style="margin: 50px;"></video>
+
+        <h2>iframe </h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ADjLIKKjaxY?si=SfeLaVfA-gjpXW2L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="400" height="230" src="https://www.youtube.com/embed/wdwKfcf4TfU?si=cVJ_5ajHXKhbqAtv"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+    </section>
+
+    <section>
+        <table>
+            <tr>
+                <th>sr no</th>
+                <th>std no</th>
+                <th>std name</th>
+                <th>result</th>
+            </tr>
+            <body>
+                <tr>
+                    <td>1</td>
+                    <td>123</td>
+                    <td>shubham</td>
+                    <td>pass</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>123</td>
+                    <td>shubham</td>
+                    <td>pass</td>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>123</td>
+                    <td>shubham</td>
+                    <td>pass</td>
+                </tr>
+            </body>
+            <tfoot>
+                <th colspan="3">Total std 3</th>
+            </tfoot>
+        </table>
+    </section>
+
+
+
+
+
+</body>
+
+</html>
